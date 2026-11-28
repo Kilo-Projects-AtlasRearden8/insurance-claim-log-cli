@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimlog"
+version = "1.0.0"
+description = "Local-first CLI for logging insurance claims: claim numbers, adjusters, deadlines, payouts."
+requires-python = ">=3.8"
+authors = [{name = "Asdale Dynamics, LLC"}]
+license = {text = "MIT"}
+readme = "README.md"
+
+[project.scripts]
+claimlog = "claimlog.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["claimlog*"]
